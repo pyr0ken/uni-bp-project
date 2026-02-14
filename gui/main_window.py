@@ -2,7 +2,7 @@ from PyQt6.QtWidgets import (
     QMainWindow, QWidget, QVBoxLayout, QHBoxLayout, QLabel, 
     QPushButton, QStackedWidget, QFrame, QMessageBox,
     QTabWidget, QGroupBox, QFormLayout, QLineEdit, QCheckBox,
-    QDialog, QDialogButtonBox
+    QDialog, QDialogButtonBox, QScrollArea
 )
 from PyQt6.QtCore import Qt, pyqtSignal
 from PyQt6.QtGui import QIcon
@@ -193,7 +193,7 @@ class StatisticsDialog(QDialog):
     def setup_ui(self):
         """Setup UI"""
         self.setWindowTitle("📊 آمار و گزارش")
-        self.setMinimumSize(500, 400)
+        self.setMinimumSize(550, 500)
         self.setStyleSheet("""
             QDialog {
                 background-color: #FFFFFF;
@@ -216,13 +216,24 @@ class StatisticsDialog(QDialog):
             QLabel {
                 color: #424242;
                 padding: 4px;
+                font-size: 14px;
             }
         """)
         
-        layout = QVBoxLayout(self)
+        main_layout = QVBoxLayout(self)
+        
+        # Scroll area for content
+        scroll = QScrollArea()
+        scroll.setWidgetResizable(True)
+        scroll.setFrameShape(QFrame.Shape.NoFrame)
+        
+        content = QWidget()
+        layout = QVBoxLayout(content)
+        layout.setSpacing(12)
         
         # Get statistics
         stats = self.data_manager.get_recipe_statistics(self.user.user_id)
+        usage_counts = self.data_manager.get_recipe_usage_counts(self.user.user_id)
         
         # General statistics
         general_group = QGroupBox("آمار کلی")
@@ -243,15 +254,20 @@ class StatisticsDialog(QDialog):
             
             layout.addWidget(category_group)
         
-        # Most popular recipes
-        if stats['popular_recipes']:
+        # Most popular recipes (only those with usage > 0)
+        used_recipes = [r for r in stats['popular_recipes']
+                        if usage_counts.get(r.recipe_id, 0) > 0]
+        
+        if used_recipes:
             popular_group = QGroupBox("محبوب‌ترین غذاها")
             popular_layout = QVBoxLayout(popular_group)
+            popular_layout.setSpacing(8)
             
-            usage_counts = self.data_manager.get_recipe_usage_counts(self.user.user_id)
-            for i, recipe in enumerate(stats['popular_recipes'], 1):
+            for i, recipe in enumerate(used_recipes, 1):
                 count = usage_counts.get(recipe.recipe_id, 0)
-                label = QLabel(f"{i}. {recipe.name} ({count} بار استفاده)")
+                label = QLabel(f"  {i}.  {recipe.name}  —  {count} بار استفاده")
+                label.setMinimumHeight(30)
+                label.setWordWrap(True)
                 popular_layout.addWidget(label)
             
             layout.addWidget(popular_group)
@@ -280,11 +296,13 @@ class StatisticsDialog(QDialog):
             layout.addWidget(nutrition_group)
         
         layout.addStretch()
+        scroll.setWidget(content)
+        main_layout.addWidget(scroll)
         
         # Close button
         close_btn = QPushButton("بستن")
         close_btn.clicked.connect(self.close)
-        layout.addWidget(close_btn)
+        main_layout.addWidget(close_btn)
 
 
 class MainWindow(QMainWindow):
