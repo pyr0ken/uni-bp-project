@@ -1,0 +1,200 @@
+[
+  {
+    "list_id": "5e86d12a-7c89-4582-a051-862953f9f103",
+    "user_id": "9b0f3a8f-bf6f-41fe-82c6-79723129762a",
+    "week_number": 7,
+    "year": 2026,
+    "items": [
+      {
+        "item_id": "8fae86e0-69e8-4358-9d9f-86b60bfe3bd4",
+        "name": "برنج ایرانی",
+        "amount": 30,
+        "unit": "پیمانه",
+        "is_purchased": false
+      },
+      {
+        "item_id": "7cddb60e-6e54-4500-95f9-64ca947a4c1c",
+        "name": "تخم‌مرغ",
+        "amount": 45,
+        "unit": "عدد",
+        "is_purchased": false
+      },
+      {
+        "item_id": "eb1135fc-e19e-4e41-9a32-9ae7da37d63e",
+        "name": "رب گوجه",
+        "amount": 5,
+        "unit": "قاشق غذاخوری",
+        "is_purchased": false
+      },
+      {
+        "item_id": "fde670e8-5696-4999-9eda-1a4c2e6fd1b9",
+        "name": "رشته آش",
+        "amount": 1000,
+        "unit": "گرم",
+        "is_purchased": false
+      },
+      {
+        "item_id": "1f565e23-95bc-484a-b0b4-8daafd1e33b1",
+        "name": "روغن",
+        "amount": 42,
+        "unit": "قاشق غذاخوری",
+        "is_purchased": false
+      },
+      {
+        "item_id": "1c3e6ca9-6e16-486b-83fe-d97808da1c6c",
+        "name": "زردچوبه",
+        "amount": 13.75,
+        "unit": "قاشق چایخوری",
+        "is_purchased": false
+      },
+      {
+        "item_id": "efee2477-8bfc-431c-aeb2-1b12a7714066",
+        "name": "زرشک",
+        "amount": 450,
+        "unit": "گرم",
+        "is_purchased": false
+      },
+      {
+        "item_id": "8657fa20-85fc-477d-b219-0aca1c7a31b5",
+        "name": "زعفران",
+        "amount": 9,
+        "unit": "قاشق چایخوری",
+        "is_purchased": false
+      },
+      {
+        "item_id": "f31ede4d-8cf8-4ab8-96be-cad30ac49d60",
+        "name": "سبزی آش",
+        "amount": 1500,
+        "unit": "گرم",
+        "is_purchased": false
+      },
+      {
+        "item_id": "89286538-0579-450e-ba07-81d820ea85ea",
+        "name": "سبزی قورمه",
+        "amount": 2000,
+        "unit": "گرم",
+        "is_purchased": false
+      },
+      {
+        "item_id": "c54d7ee3-bf03-418b-a937-ba215e0bca63",
+        "name": "سبزی کوکو",
+        "amount": 2500,
+        "unit": "گرم",
+        "is_purchased": false
+      },
+      {
+        "item_id": "907a6416-8f7c-4d2f-a201-47d0d9caa054",
+        "name": "عدس",
+        "amount": 2.5,
+        "unit": "پیمانه",
+        "is_purchased": false
+      },
+      {
+        "item_id": "ac63cde9-c60b-44c1-9efd-aa5dccedde7a",
+        "name": "فلفل سیاه",
+        "amount": 4.25,
+        "unit": "قاشق چایخوری",
+        "is_purchased": false
+      },
+      {
+        "item_id": "0c056ace-ead4-4de6-8c4b-cb4e69bab2e5",
+        "name": "لوبیا قرمز",
+        "amount": 4,
+        "unit": "پیمانه",
+        "is_purchased": false
+      },
+      {
+        "item_id": "529d1bd2-0ef3-4ff0-abbc-45e78125b9c5",
+        "name": "لوبیا چیتی",
+        "amount": 2.5,
+        "unit": "پیمانه",
+        "is_purchased": false
+      },
+      {
+        "item_id": "ae37ca38-ff86-44ac-b6fb-b5d2ea24b18d",
+        "name": "لیمو عمانی",
+        "amount": 16,
+        "unit": "عدد",
+        "is_purchased": false
+      },
+      {
+        "item_id": "4179ef26-f45c-4223-a3ce-c6e25a81d448",
+        "name": "مرغ",
+        "amount": 3,
+        "unit": "عدد",
+        "is_purchased": false
+      },
+      {
+        "item_id": "92cb6975-539c-4b0e-86b6-b84ca1a61607",
+        "name": "نخود",
+        "amount": 2.5,
+        "unit": "پیمانه",
+        "is_purchased": false
+      },
+      {
+        "item_id": "7c7c7e27-3d07-4d79-bfd6-b70dc20b9926",
+        "name": "نعناع خشک",
+        "amount": 10,
+        "unit": "قاشق غذاخوری",
+        "is_purchased": false
+      },
+      {
+        "item_id": "33551396-891f-44f9-af9a-4ffa74a5e865",
+        "name": "نمک",
+        "amount": 17.5,
+        "unit": "قاشق چایخوری",
+        "is_purchased": false
+      },
+      {
+        "item_id": "c4798822-ac5a-4925-a3a3-828579111cd0",
+        "name": "پیاز",
+        "amount": 38,
+        "unit": "عدد",
+        "is_purchased": false
+      },
+      {
+        "item_id": "c76a4684-ce53-439e-9895-1860a89710ed",
+        "name": "کره",
+        "amount": 540,
+        "unit": "گرم",
+        "is_purchased": false
+      },
+      {
+        "item_id": "6e7c717e-bfbc-4a22-a192-f2964be82dbd",
+        "name": "کشک",
+        "amount": 1000,
+        "unit": "میلی‌لیتر",
+        "is_purchased": false
+      },
+      {
+        "item_id": "feea7064-133a-4bf7-b6ad-6a17a5471265",
+        "name": "گردو",
+        "amount": 250,
+        "unit": "گرم",
+        "is_purchased": false
+      },
+      {
+        "item_id": "702cb179-fa5c-4f35-9443-7c5f879b8f45",
+        "name": "گوجه فرنگی",
+        "amount": 15,
+        "unit": "عدد",
+        "is_purchased": false
+      },
+      {
+        "item_id": "218c2cc7-0e99-4923-b634-8e53a599ce9e",
+        "name": "گوشت چرخ‌کرده",
+        "amount": 3000,
+        "unit": "گرم",
+        "is_purchased": false
+      },
+      {
+        "item_id": "9854761e-adbe-48ea-83fc-47f003c1c1ff",
+        "name": "گوشت گوسفندی",
+        "amount": 1600,
+        "unit": "گرم",
+        "is_purchased": false
+      }
+    ],
+    "created_at": "2026-02-14T06:57:55.955012"
+  }
+]

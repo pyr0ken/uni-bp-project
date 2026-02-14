@@ -1,0 +1,30 @@
+[
+  {
+    "user_id": "9b0f3a8f-bf6f-41fe-82c6-79723129762a",
+    "first_name": "علی",
+    "last_name": "محمدی",
+    "username": "ali",
+    "password_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "dietary_restrictions": []
+  },
+  {
+    "user_id": "ce16a04a-091d-496c-9eb0-b3493a2ab605",
+    "first_name": "سارا",
+    "last_name": "احمدی",
+    "username": "sara",
+    "password_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "dietary_restrictions": [
+      "حساسیت به لاکتوز"
+    ]
+  },
+  {
+    "user_id": "b36d8d51-9475-4eed-82a2-532d037bfd43",
+    "first_name": "رضا",
+    "last_name": "کریمی",
+    "username": "reza",
+    "password_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "dietary_restrictions": [
+      "حساسیت به گلوتن"
+    ]
+  }
+]
